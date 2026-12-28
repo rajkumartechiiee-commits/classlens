@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassLens — Real-Time Lecture Feedback &amp; Doubt Hub</title>
+  <meta name="description" content="Anonymous live pace feedback, upvoted student doubt wall, concept check polls, and post-class confusion heatmaps." />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#lobby" data-nav="lobby">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" fill="none">
+            <rect x="4" y="6" width="20" height="14" rx="3" stroke="currentColor" stroke-width="2"/>
+            <path d="M9 14l3 3 7-7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M10 23h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>ClassLens</strong>
+          <small>Live Lecture Feedback</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <button class="nav-btn active" data-nav="lobby" type="button">Sessions</button>
+        <button class="nav-btn" data-nav="live" type="button">Student Room</button>
+        <button class="nav-btn" data-nav="heatmap" type="button">Confusion Heatmap</button>
+        <button class="nav-btn" data-nav="faculty" type="button">Faculty Console</button>
+      </nav>
+
+      <div class="auth-area" id="authArea"></div>
+    </div>
+  </header>
+
+  <main class="container" id="appRoot">
+    <div class="loading-state">Loading ClassLens…</div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><strong>ClassLens</strong> · Making lectures two-way, anonymous, and adaptive</span>
+      <span class="footer-note">Demo codes: <strong>DSA101</strong> (live) · <strong>DBMS2</strong> (ended) · Offline-ready</span>
+    </div>
+  </footer>
+
+  <div id="modalRoot" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+  <div id="toastRoot" class="toast-stack" aria-live="polite"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
